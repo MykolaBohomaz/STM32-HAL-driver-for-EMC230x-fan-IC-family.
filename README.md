@@ -70,7 +70,6 @@ EMC230x_STM32_HAL_Driver/
 │   ├── closed_loop_rpm.c
 │   └── fault_readback.c
 ├── docs/
-│   ├── wiring.md
 │   └── limitations.md
 ├── README.md
 ├── LICENSE
@@ -202,8 +201,6 @@ Fan +12V      -> Steady +12V supply
 Fan TACH      -> EMC230x TACHx input with pull-up to 3.3V
 Fan PWM input -> EMC230x PWMx output
 ```
-
-See [`docs/wiring.md`](docs/wiring.md) for more detail.
 
 ## I2C address notes
 
